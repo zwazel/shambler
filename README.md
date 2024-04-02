@@ -1,7 +1,7 @@
-# Shambler &emsp; [![License]][mit] [![License]][apache] [![Latest Version]][crates.io] [![Documentation]][docs.rs]
+# Shambler &emsp; [![LicenseMit]][mit] [![LicenseApache]][apache] [![Latest Version]][crates.io] [![Documentation]][docs.rs]
 
-[License]: https://img.shields.io/badge/license-MIT-blue.svg
-[License]: https://img.shields.io/badge/license-Apache-blue.svg
+[LicenseMit]: https://img.shields.io/badge/license-MIT-blue.svg
+[LicenseApache]: https://img.shields.io/badge/license-Apache-blue.svg
 [apache]: LICENSE-APACHE
 [mit]: LICENSE-MIT
 
